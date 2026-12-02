@@ -5,23 +5,23 @@
 class Bragger < Formula
   desc "Job application tracker and AI-powered resume generator"
   homepage "https://github.com/ewurch/bragger"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ewurch/bragger/releases/download/v0.4.0/bragger_0.4.0_darwin_amd64.tar.gz"
-      sha256 "29acbfa74401336efd6f3d5e11d7aa83288776547d9e1426cfc5eb310de0cace"
+      url "https://github.com/ewurch/bragger/releases/download/v0.5.0/bragger_0.5.0_darwin_amd64.tar.gz"
+      sha256 "b02f1315dab5270fc689bb4a6318690605c5da2c6ae4ca19aca72d963de6fd7e"
 
-      def install
+      define_method(:install) do
         bin.install "bragger"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ewurch/bragger/releases/download/v0.4.0/bragger_0.4.0_darwin_arm64.tar.gz"
-      sha256 "5940da4acd0f29bd655269c6d7a5c8ece3087e14d4653d8a269d122f32953280"
+      url "https://github.com/ewurch/bragger/releases/download/v0.5.0/bragger_0.5.0_darwin_arm64.tar.gz"
+      sha256 "c87c6e7c67e29db42d009c4f3d1d64eafcea4228fe533113a51b2a7c8b1d0c4a"
 
-      def install
+      define_method(:install) do
         bin.install "bragger"
       end
     end
@@ -29,16 +29,16 @@ class Bragger < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ewurch/bragger/releases/download/v0.4.0/bragger_0.4.0_linux_amd64.tar.gz"
-      sha256 "868c5337e95bc6b1729bae20b4350d680c7536338538c214114e2bf0f30b929a"
-      def install
+      url "https://github.com/ewurch/bragger/releases/download/v0.5.0/bragger_0.5.0_linux_amd64.tar.gz"
+      sha256 "eba2a1c6124a8f75eb792446e169af28d3a61dc37730f3dedd3434033514768e"
+      define_method(:install) do
         bin.install "bragger"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ewurch/bragger/releases/download/v0.4.0/bragger_0.4.0_linux_arm64.tar.gz"
-      sha256 "afc46f748c3b2bceb1d0dbf217465e0c292cc81db307f5d20765b8468d43c0b1"
-      def install
+      url "https://github.com/ewurch/bragger/releases/download/v0.5.0/bragger_0.5.0_linux_arm64.tar.gz"
+      sha256 "e0bbd3ec37365855128f649db90078b1cd480b848624a01a1cacb896c376f3e2"
+      define_method(:install) do
         bin.install "bragger"
       end
     end
